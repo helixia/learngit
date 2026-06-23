@@ -1,0 +1,6 @@
+models/
+assets/
+outputs/
+*.pt
+__pycache__/
+*.pyc
